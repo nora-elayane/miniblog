@@ -1,0 +1,77 @@
+:root {
+  --plum: #713b4b;
+  --rose: #a65f70;
+  --blush: #ddaead;
+  --cream: #f7eee5;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--plum);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.header {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding: clamp(2.5rem, 7vw, 4.5rem) 1.5rem;
+  text-align: center;
+  background: var(--plum);
+  border-radius: 0 0 2.5rem 2.5rem;
+  box-shadow: 0 12px 30px rgba(113, 59, 75, 0.25);
+}
+
+/* decorative circles */
+.header::before,
+.header::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  background: var(--rose);
+}
+
+.header::before {
+  width: 220px;
+  height: 220px;
+  top: -110px;
+  left: -60px;
+  opacity: 0.55;
+}
+
+.header::after {
+  width: 160px;
+  height: 160px;
+  right: -40px;
+  bottom: -80px;
+  opacity: 0.45;
+}
+
+.header h1 {
+  margin: 0;
+  color: var(--cream);
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* small accent line under the title */
+.header h1::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 0.8rem auto 0;
+  border-radius: 999px;
+  background: var(--blush);
+}
+
+.header p {
+  max-width: 55ch;
+  margin: 1rem auto 0;
+  color: var(--blush);
+  font-size: clamp(1rem, 2.5vw, 1.15rem);
+  line-height: 1.6;
+}

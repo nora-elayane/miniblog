@@ -1,0 +1,19 @@
+.post-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem;
+}
+
+/* "Aucun article trouvé." */
+.post-list-empty {
+  max-width: 420px;
+  margin: 3rem auto;
+  padding: 2rem;
+  text-align: center;
+  color: var(--plum, #713b4b);
+  border: 2px dashed var(--blush, #ddaead);
+  border-radius: 1rem;
+}
